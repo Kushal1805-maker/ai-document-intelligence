@@ -244,4 +244,4 @@ For support, please open an issue in the GitHub repository or contact the develo
 
 ---
 
-**Built with ❤️ for intelligent document analysis**
+**Built with ❤️ for intelligent document analysis**# ai-document-intelligence
